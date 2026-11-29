@@ -1,0 +1,8 @@
+{
+  "name": "BRPL HT Breaker Health Review",
+  "description": "Formal mobile-first engineering review portal for BRPL 11/33/66 kV breaker health indexing (2025 OPM) and 2019–2026 tripping reliability intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
